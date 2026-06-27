@@ -1,0 +1,13 @@
+*
+!Dockerfile
+!docker-entrypoint.sh
+!requirements-docker.txt
+!main.py
+!runpod_job.py
+!open/
+!open/**
+
+models/.locks/
+__pycache__/
+*.py[cod]
+*.csv

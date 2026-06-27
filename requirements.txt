@@ -1,0 +1,7 @@
+numpy>=2.0
+torch>=2.4
+torchvision>=0.19
+transformers @ git+https://github.com/huggingface/transformers.git@main
+accelerate>=1.2
+pillow>=10
+PyQt6>=6.7,<6.8

@@ -1,0 +1,4 @@
+numpy>=2.0,<3
+accelerate>=1.2,<2
+pillow>=10,<13
+transformers @ git+https://github.com/huggingface/transformers.git@main
